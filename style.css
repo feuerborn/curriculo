@@ -9,4 +9,11 @@ body{
 h1{
     font-size: xx-large;
     font-weight: bold;
+    color:#00032e;
+}
+h2{
+    border-bottom: 2px solid;
+    color: #000441;
+    padding-bottom: 2px;
+    margin-top: 10px;
 }
